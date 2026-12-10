@@ -1,36 +1,33 @@
 # Sun & Moon
 
-**Backend Developer** — 서비스를 나누고, 이어 붙이고, 운영하는 시스템을 만듭니다.
-설계 결정은 ADR 로 남기고, AI Agent 와 함께 개발하는 방식을 규칙으로 정리하고 있습니다.
+백엔드 개발자입니다. 서비스를 나누고, 서로 잇고, 운영까지 하는 일을 해 왔습니다.
+요즘은 AI Agent와 함께 개발하면서, 사람이 정할 것과 AI에게 맡길 것을 나누는 규칙을 만들고 있습니다.
 
 ## 대표 프로젝트
 
 ### [sun-moon-java-platform](https://github.com/schware/sun-moon-java-platform)
-매장 주문·주방·매출 시스템. 손님 주문(QR·앱·키오스크)부터 POS·주방 화면·매출까지를
-Spring Boot 서비스 6개, Netty Device Server, React 단말 화면, Electron 매장 셸로 나누어 만들었습니다.
-설계 결정 15편을 ADR 로 남겼습니다.
+매장에서 주문이 들어와 주방을 거쳐 매출로 남기까지, 그 흐름 전체를 직접 설계하고 만들어 본 프로젝트입니다.
+서비스를 여섯 개로 나누고, 매장 단말과는 Netty 서버로 붙였습니다. 왜 그렇게 나눴는지는 ADR 15편에 남겨 두었습니다.
 `Java 21` `Spring Boot` `Netty` `PostgreSQL` `Redis` `React` `TypeScript` `Electron` `Docker`
 
 ### [AI-Native-Development-Rules](https://github.com/schware/AI-Native-Development-Rules)
-AI Agent 와 함께 개발할 때, 사람의 요청·AI 의 제안·사람의 결정 사이에 경계를 세우는 규칙입니다.
-결정을 채팅 속에 묻지 않고 기록으로 남기는 방법을 v0.5 까지 다듬었고, 진행 방식(Sun, Moon)과 함께 하나의 흐름(SunMoon)으로 정리했습니다.
-아래 프로젝트에 적용하고 있습니다.
+AI Agent와 일하다 보면 답이 그럴듯해서 그냥 넘어가게 되고, 왜 그렇게 정했는지는 채팅 속에 묻혀 버립니다.
+그래서 누가 무엇을 정했는지 기록으로 남기는 규칙을 만들고 있습니다.
+지금은 진행 방식(Sun, Moon)까지 하나의 흐름(SunMoon)으로 묶었고, 아래 프로젝트에 직접 써 보면서 고쳐 가고 있습니다.
 
 ### [aidev-KEDP001](https://github.com/schware/aidev-KEDP001)
-한국 경제 데이터 플랫폼. 한국은행 ECOS·KOSIS·공공데이터포털의 공식 통계를 수집해 보여 줍니다.
-위 규칙을 적용해 만든 프로젝트입니다.
-배포는 세 가지로 나누어 운영합니다. 개발 서버 build, GitHub Actions build + GHCR(최근 5개 보관), GitHub Actions build + artifact(14일 안에 확정).
-어느 방식이든 PR 검사를 통과해 main에 merge된 commit만 배포합니다.
+한국은행, 통계청 같은 곳의 공식 통계를 모아서 보여 주는 서비스입니다. 이 규칙을 처음 끝까지 적용해 본 프로젝트입니다.
+배포도 직접 운영해 보고 싶어서, 개발 서버에서 빌드하는 방법과 GitHub Actions로 빌드하는 방법을 함께 두었습니다.
 `Go` `Rust` `gRPC` `TypeScript` `PostgreSQL` `Docker` `GitHub Actions` `GHCR`
 
 ### [aidev-TKIK001](https://github.com/schware/aidev-TKIK001)
-AI Thinking Archive. 생각이 발전하는 과정을 쓴 Markdown 문서를 혼자 보관하고, Tag로 연결하고, 고른 문서만 로그인 없이 공개하는 개인 아카이브입니다.
-위 규칙으로 결정 35개를 기록하며 만들었습니다. GitHub OAuth 로그인, 공개·비공개 권한, MySQL full-text 검색, 집 서버에 nginx IP 허용 목록으로 배포했습니다.
+AI와 이야기하며 정리한 생각을 Markdown으로 모아 두는 개인 아카이브입니다. Obsidian 같은 걸 직접 만들어 보고 싶었습니다.
+혼자 쓰지만 몇 개는 골라서 로그인 없이 읽을 수 있게 열어 두었고, 집 서버에 올려 쓰고 있습니다. 만들면서 내린 결정 35개를 기록으로 남겼습니다.
 `Java 25` `Spring Boot 4` `Next.js` `TypeScript` `MySQL` `nginx` `Docker`
 
 ## 기술
 
-- **Backend**: Java 21, Spring Boot 3, Netty, Go, REST, WebSocket, gRPC
-- **Data**: PostgreSQL (JSONB, postgres_fdw), Redis
-- **Frontend · Client**: React, TypeScript, Electron
+- **Backend**: Java, Spring Boot, Netty, Go, REST, WebSocket, gRPC
+- **Data**: PostgreSQL (JSONB, postgres_fdw), MySQL, Redis
+- **Frontend · Client**: React, Next.js, TypeScript, Electron
 - **운영**: Docker, Debian, nginx, GitHub Actions, GHCR
