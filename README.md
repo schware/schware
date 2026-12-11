@@ -1,19 +1,20 @@
 # Sun & Moon
 
-백엔드 개발자입니다. 서비스를 나누고, 서로 잇고, 운영까지 하는 일을 해 왔습니다.
-요즘은 AI Agent와 함께 개발하면서, 사람이 정할 것과 AI에게 맡길 것을 나누는 규칙을 만들고 있습니다.
+Back-End 개발을 하고 있습니다.
+개발을 진행하면서 새로운 시스템을 연결하거나 운영까지 하는 일을 하고 있습니다.
+AI Agent와 함께 개발하며, 사람이 결정할 것과 AI에게 맡길 것을 구분하는 개발 규칙을 만들고 있습니다.
 
 ## 대표 프로젝트
 
 ### [sun-moon-java-platform](https://github.com/schware/sun-moon-java-platform)
 매장에서 주문이 들어와 주방을 거쳐 매출로 남기까지, 그 흐름 전체를 직접 설계하고 만들어 본 프로젝트입니다.
-서비스를 여섯 개로 나누고, 매장 단말과는 Netty 서버로 붙였습니다. 왜 그렇게 나눴는지는 ADR 15편에 남겨 두었습니다.
+서비스를 여섯 개로 나누고, 매장 단말과는 Netty 서버로 붙였습니다.
 `Java 21` `Spring Boot` `Netty` `PostgreSQL` `Redis` `React` `TypeScript` `Electron` `Docker`
 
 ### [AI-Native-Development-Rules](https://github.com/schware/AI-Native-Development-Rules)
 AI Agent와 일하다 보면 답이 그럴듯해서 그냥 넘어가게 되고, 왜 그렇게 정했는지는 채팅 속에 묻혀 버립니다.
 그래서 누가 무엇을 정했는지 기록으로 남기는 규칙을 만들고 있습니다.
-지금은 진행 방식(Sun, Moon)까지 하나의 흐름(SunMoon)으로 묶었고, 아래 프로젝트에 직접 써 보면서 고쳐 가고 있습니다.
+
 
 ### [aidev-KEDP001](https://github.com/schware/aidev-KEDP001)
 한국은행, 통계청 같은 곳의 공식 통계를 모아서 보여 주는 서비스입니다. 이 규칙을 처음 끝까지 적용해 본 프로젝트입니다.
@@ -22,7 +23,7 @@ AI Agent와 일하다 보면 답이 그럴듯해서 그냥 넘어가게 되고, 
 
 ### [aidev-TKIK001](https://github.com/schware/aidev-TKIK001)
 AI와 이야기하며 정리한 생각을 Markdown으로 모아 두는 개인 아카이브입니다. Obsidian 같은 걸 직접 만들어 보고 싶었습니다.
-혼자 쓰지만 몇 개는 골라서 로그인 없이 읽을 수 있게 열어 두었고, 집 서버에 올려 쓰고 있습니다. 만들면서 내린 결정 35개를 기록으로 남겼습니다.
+혼자 쓰지만 몇 개는 골라서 로그인 없이 읽을 수 있게 열어 두었고, 집 서버에 올려 쓰고 있습니다.
 `Java 25` `Spring Boot 4` `Next.js` `TypeScript` `MySQL` `nginx` `Docker`
 
 ## 기술
