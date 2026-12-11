@@ -6,15 +6,14 @@ AI Agent와 함께 개발하며, 사람이 결정할 것과 AI에게 맡길 것�
 
 ## 대표 프로젝트
 
-### [sun-moon-java-platform](https://github.com/schware/sun-moon-java-platform)
-매장에서 주문이 들어와 주방을 거쳐 매출로 남기까지, 그 흐름 전체를 직접 설계하고 만들어 본 프로젝트입니다.
-서비스를 여섯 개로 나누고, 매장 단말과는 Netty 서버로 붙였습니다.
-`Java 21` `Spring Boot` `Netty` `PostgreSQL` `Redis` `React` `TypeScript` `Electron` `Docker`
-
 ### [AI-Native-Development-Rules](https://github.com/schware/AI-Native-Development-Rules)
 AI Agent와 일하다 보면 답이 그럴듯해서 그냥 넘어가게 되고, 왜 그렇게 정했는지는 채팅 속에 묻혀 버립니다.
 그래서 누가 무엇을 정했는지 기록으로 남기는 규칙을 만들고 있습니다.
 
+### [sun-moon-java-platform](https://github.com/schware/sun-moon-java-platform)
+매장에서 주문이 들어와 주방을 거쳐 매출로 남기까지, 그 흐름 전체를 직접 설계하고 만들어 본 프로젝트입니다.
+서비스를 여섯 개로 나누고, 매장 단말과는 Netty 서버로 붙였습니다.
+`Java 21` `Spring Boot` `Netty` `PostgreSQL` `Redis` `React` `TypeScript` `Electron` `Docker`
 
 ### [aidev-KEDP001](https://github.com/schware/aidev-KEDP001)
 한국은행, 통계청 같은 곳의 공식 통계를 모아서 보여 주는 서비스입니다. 이 규칙을 처음 끝까지 적용해 본 프로젝트입니다.
