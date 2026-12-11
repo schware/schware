@@ -23,7 +23,7 @@ AI Agent와 일하다 보면 답이 그럴듯해서 그냥 넘어가게 되고, 
 
 ### [aidev-TKIK001](https://github.com/schware/aidev-TKIK001)
 AI와 이야기하며 정리한 생각을 Markdown으로 모아 두는 개인 아카이브입니다. Obsidian 같은 걸 직접 만들어 보고 싶었습니다.
-혼자 쓰지만 몇 개는 골라서 로그인 없이 읽을 수 있게 열어 두었고, 집 서버에 올려 쓰고 있습니다.
+혼자 쓰지만 몇 개는 골라서 로그인 없이 읽을 수 있게 열어 두었고, Linux Server 올려서 동작 시키고 있습니다.
 `Java 25` `Spring Boot 4` `Next.js` `TypeScript` `MySQL` `nginx` `Docker`
 
 ## 기술
