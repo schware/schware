@@ -82,5 +82,5 @@ Claude Code로 개발했고, 지켜야 할 규칙은 저장소의 CLAUDE.md에 �
 - **Backend**: Java, Spring Boot, Netty, Go, Python, REST, WebSocket, gRPC
 - **Data**: PostgreSQL (JSONB, postgres_fdw), MySQL, Redis
 - **Frontend · Client**: React, Next.js, TypeScript, Electron
-- **AI**: Claude API, LangChain, Embedding (Voyage AI, OpenAI)
+- **AI**: Claude API, LangChain, Embedding (OpenAI, Voyage AI, Gemini API)
 - **Infra Ops**: Docker, Debian, nginx, GitHub Actions, GHCR
