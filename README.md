@@ -4,10 +4,11 @@
 AI Agent와 함께 개발하면서, 사람이 정할 것과 AI에게 맡길 것을 나누고 그 결정을 기록으로 남기는 규칙을 만들고 있습니다.
 
 아래 프로젝트는 그 규칙으로 만든 것들이고, 일부는 개인 Linux 서버에서 운영하고 있습니다.
-운영 중인 서비스는 https://sunmoonwork.duckdns.org/ 에서 볼 수 있습니다.
-초대 전용이라, 보고 싶으시면 key를 요청해 주세요.
+운영 중인 서비스는 초대 전용이라, 보고 싶으시면 key를 요청해 주세요.
 
 소스는 aidev-KEDP001만 공개하고, 나머지는 비공개로 두었습니다. 대신 실제 운영 화면으로 소개합니다.
+
+[운영 화면 (gate)](gate/images)
 
 <p>
   <img src="gate/images/01-front.png" width="49%" alt="첫 화면">
@@ -32,7 +33,7 @@ Claude Code로 개발했고, Claude Code 설정은 저장소의 .claude 폴더�
   <img src="kedp/images/02-indicator.png" width="49%" alt="지표 상세">
 </p>
 
-### 통관 서류 AI 파이프라인 (asap)
+### [통관 서류 AI 파이프라인 (asap)](asap/images)
 통관 서류(Invoice) PDF를 읽어 필드를 뽑고 금액을 검사한 뒤, HS 코드 후보를 찾아 주는 과정을 다시 보여 주는 시연입니다.
 같은 일을 API를 직접 부르는 방식과 LangChain으로 만든 방식 두 가지로 돌려 결과를 나란히 비교합니다. 샘플은 모두 가짜 서류입니다.
 `Python` `Claude API` `LangChain` `Voyage AI` `OpenAI Embedding`
@@ -46,9 +47,10 @@ Claude Code로 개발했고, Claude Code 설정은 저장소의 .claude 폴더�
   <img src="asap/images/06-compare.png" width="49%" alt="직접 호출과 LangChain 비교">
 </p>
 
-### Lucky Streak Box
+### [Lucky Streak Box](lusb/images)
 평일마다 영어 문장 하나. 단어 순서를 맞히고 출석하는 작은 습관을 매일 이어 가도록 돕습니다.
 주말에는 그 주 문장을 횟수 제한 없이 다시 풀어 보는 복습 화면이 열립니다.
+`Java`
 
 <p>
   <img src="lusb/images/01-home.png" width="49%" alt="로그인 화면">
@@ -61,12 +63,19 @@ AI와 이야기하며 정리한 생각을 Markdown으로 모아 두는 개인 �
 Claude Code로 개발했고, 지켜야 할 규칙은 저장소의 CLAUDE.md에 두었습니다.
 `Java 25` `Spring Boot 4` `Next.js` `TypeScript` `MySQL` `nginx` `Docker`
 
-### sun-moon-java-platform
+### [sun-moon-java-platform](sun-moon/images)
 매장에서 주문이 들어와 주방을 거쳐 매출로 남기까지, 그 흐름 전체를 직접 설계하고 만든 프로젝트입니다.
 서비스를 여섯 개로 나누고, 매장 단말과는 Netty 서버로 연결했습니다. 지금은 새 서버로 옮기는 중입니다.
 `Java 21` `Spring Boot` `Netty` `PostgreSQL` `Redis` `React` `TypeScript` `Electron` `Docker`
 
-
+<p>
+  <img src="sun-moon/images/20-pos.png" width="49%" alt="POS 단말">
+  <img src="sun-moon/images/30-kds.png" width="49%" alt="KDS 주방 화면">
+</p>
+<p>
+  <img src="sun-moon/images/51-bo-sales.png" width="49%" alt="BO 매출 조회">
+  <img src="sun-moon/images/54-bo-devices.png" width="49%" alt="BO 장비">
+</p>
 
 ## 기술
 
