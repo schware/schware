@@ -52,7 +52,7 @@
   <img src="lusb/images/04-review.png" width="49%" alt="주말 복습 화면">
 </p>
 
-### aidev-TKIK001
+### [AI Thinking Archive (TKIK001)](tkik/design.md)
 AI와 이야기하며 정리한 생각을 Markdown으로 모아 두는 개인 아카이브입니다. Obsidian 같은 도구를 직접 만들어 보고 싶었습니다.
 혼자 쓰지만 일부 글은 로그인 없이 읽을 수 있게 열어 두었고, Linux 서버에 올려 운영하고 있습니다.
 `Java 25` `Spring Boot 4` `Next.js` `TypeScript` `MySQL` `nginx` `Docker`
